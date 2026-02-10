@@ -1,0 +1,120 @@
+1.A
+po 8
+ut 6
+st 6
+ct 4 4
+pa 6
+1.B
+po 6 1
+ut 6 2
+st 6
+ct 6 1
+pa 6
+1.C
+po 4 3
+ut 6 1
+st 6
+ct 8
+pa 6
+2.A
+po 8
+ut 5 3
+st 6
+ct 5 2
+pa 6
+2.B
+po 8
+ut 6 1
+st 6
+ct 5 3
+pa 6
+2.C
+po 4 3
+ut 5 3
+st 6
+ct 6 2
+pa 6
+3.A
+po 6
+ut 6 9
+st 6
+ct -1 8
+pa 6
+3.B
+po 6
+ut 5 3
+st 6
+ct 8
+pa 6
+3.C
+po 5 3
+ut 6
+st 6
+ct 8
+pa 6
+4.A
+po 6
+ut 7
+st 6
+ct 4 2
+pa 6
+4.B
+po 6 1
+ut 6
+st 6
+ct 6
+pa 6
+4.C
+po 6
+ut 7
+st 6
+ct 6
+pa 6
+4.A8
+po 6
+ut 6 1
+st 6
+ct 5 2
+pa 6
+5.A8
+po 6
+ut -1 7 1
+st 6
+ct -1 8
+pa 6
+5.B8
+po 8
+ut 4 2
+st 6
+ct -1 6 1
+pa 6
+6.A8
+po 8
+ut 5 2
+st 6
+ct 4 4
+pa 6
+6.B8
+po 6 2
+ut -1 8
+st 6
+ct 6 1
+pa 6
+7.A8
+po 6
+ut 5 3
+st 6
+ct 8
+pa 6
+8.A8
+po 6 1
+ut 7
+st 6
+ct 6
+pa 5
+8.B8
+po 4 3
+ut 6
+st 6
+ct 6
+pa 6
